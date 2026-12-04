@@ -1,259 +1,197 @@
 <div align="center">
-  
-<!-- Dynamic Typing Header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Hey+%F0%9F%91%8B+I'm+Md.+Ashraful+Islam;Full+Stack+Developer+%7C+MERN+%26+Next.js+Specialist)](https://git.io/typing-svg)
 
-<!-- Banner Image -->
-<img src="https://i.ibb.co.com/39Vgct7w/git-Hub-banner.png" alt="GitHub Banner" width="100%" />
+<img src="./assets/banner.png" alt="Md. Ashraful Islam — Full Stack Developer" width="100%" />
 
-<!-- Profile Views & Followers -->
+<br/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Full+Stack+Developer+%7C+MERN+%2B+Next.js;TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL+%E2%80%A2+Prisma;I+build+fast%2C+scalable%2C+production-ready+web+apps" alt="Typing intro" />
+</a>
+
 <p>
-  <img src="https://komarev.com/ghpvc/?username=ashraful2871&label=Profile%20Views&color=6366F1&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/ashraful2871?tab=followers">
-    <img src="https://img.shields.io/github/followers/ashraful2871?label=Followers&style=for-the-badge&color=6366F1" alt="GitHub Followers" />
-  </a>
+  <a href="https://www.linkedin.com/in/ashraful-islam-1ba47b318/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ashrafulislam2758@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/8801759030544"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://www.facebook.com/ashraful2871"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
-<!-- Social Badges -->
 <p>
-  <a href="https://www.linkedin.com/in/ashraful-islam-1ba47b318/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ashrafulislam2758@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.facebook.com/ashraful2871" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://github.com/ashraful2871" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <img src="https://img.shields.io/badge/📍_Dhaka,_Bangladesh-0D1117?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/💼_Web_Developer_@_SM_Technology-0D1117?style=flat-square" alt="Current role" />
+  <img src="https://img.shields.io/badge/🟢_Open_to_Opportunities-0D1117?style=flat-square" alt="Open to work" />
+  <img src="https://komarev.com/ghpvc/?username=ashraful2871&label=Profile%20Views&color=38BDF8&style=flat-square" alt="Profile views" />
 </p>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👋 About Me
 
-```javascript
+I'm **Md. Ashraful Islam**, a **Full Stack Developer** from Dhaka who turns ideas into clean, responsive, and scalable web applications. I work across the whole stack, from pixel-perfect UIs in **React / Next.js** to secure, well-structured APIs in **Node.js, Express, PostgreSQL and MongoDB**, with **TypeScript** everywhere.
+
+Since **June 2025** I've been shipping client work at **SM Technology**. On my own time I've built **50+ public projects**, including a multi-role salon management platform with AI integration, a ride-booking system, and a farm-to-consumer e-commerce marketplace I led as team leader.
+
+```ts
 const ashraful = {
-    pronouns: "He" | "Him",
-    location: "Mirpur, Dhaka, Bangladesh 🇧🇩",
-    role: "Junior Web Developer @ SM Technology",
-    education: "Bachelor of Arts in Sociology - Dhaka College",
-    
-    currentFocus: ["Building scalable web applications", "Next.js & TypeScript"],
-    
-    askMeAbout: ["Web Development", "MERN Stack", "React", "Next.js", "REST APIs"],
-    
-    funFact: "I love to travel—exploring places as much as I explore code! 🌍"
+  role:        "Full Stack Developer",
+  location:    "Dhaka, Bangladesh 🇧🇩",
+  currently:   "Web Developer @ SM Technology",
+  stack:       ["TypeScript", "React", "Next.js", "Node.js", "Express", "PostgreSQL", "Prisma", "MongoDB"],
+  exploring:   ["GraphQL", "AI integrations (Gemini)", "System design"],
+  strengths:   ["Clean architecture", "Role-based auth", "Responsive UI", "Team leadership"],
+  availableFor:["Full-time roles", "Freelance", "Open-source collaboration"],
 };
 ```
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
-
-### 👨‍💻 Who Am I?
-
-I'm a **Full Stack Developer** specializing in the **MERN Stack** and **Next.js**, currently working as a **Junior Web Developer** at **SM Technology**. I'm passionate about crafting seamless web experiences and building user-focused applications.
-
-- 🔭 Currently working on **enterprise-level web applications**
-- 🌱 Learning **TypeScript, Next.js & PostgreSQL**
-- 👯 Open to collaborate on **innovative web projects**
-- 💬 Ask me about **React, Node.js, MongoDB, Express.js**
-- 📫 Reach me at **ashrafulislam2758@gmail.com**
-- 📱 Contact: **+8801759030544**
-
-<br clear="both">
-
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
 <table>
-<tr>
-<td width="100" align="center">
-  <img src="https://img.icons8.com/color/96/000000/company.png" width="60"/>
-</td>
-<td>
-  <h3>Junior Web Developer</h3>
-  <p><strong>SM Technology</strong> | Dhaka, Bangladesh</p>
-  <p><em>June 2025 – Present</em></p>
-  <ul>
-    <li>Developed and customized responsive web components using HTML, CSS, and JavaScript to match client requirements</li>
-    <li>Participated in regular sprint meetings, contributing to planning, feature breakdowns, and timely delivery of tasks</li>
-    <li>Collaborated with cross-functional teams to deliver high-quality web solutions</li>
-  </ul>
-</td>
-</tr>
+  <tr>
+    <td width="72" align="center" valign="top">
+      <img src="https://img.icons8.com/fluency/96/briefcase.png" width="44" alt="Work" />
+    </td>
+    <td>
+      <b>Junior Web Developer</b> · <b>SM Technology</b><br/>
+      <sub>Dhaka, Bangladesh · June 2025 – Present</sub>
+      <ul>
+        <li>Build and customize responsive, reusable web components to match client requirements and designs.</li>
+        <li>Take part in sprint planning and feature breakdowns, delivering assigned tasks on schedule.</li>
+        <li>Work with designers, backend developers and QA to ship production-ready features for client projects.</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
 
-<div align="center">
+<table align="center">
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,html,css&perline=10" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&perline=10" alt="Frontend" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,graphql,firebase&perline=10" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Database &amp; ORM</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,prisma,mongodb&perline=10" alt="Databases" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools &amp; Deploy</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,figma&perline=10" alt="Tools" /></td>
+  </tr>
+</table>
 
-### 💻 Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" />
-</p>
-
-### ⚙️ Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql,prisma,firebase" />
-</p>
-
-### 🔧 Tools & Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,npm,figma" />
-</p>
-
-</div>
-
-### 📊 Skill Proficiency
-
-```text
-React.js        ████████████████████░░░░░   85%
-Next.js         ██████████████████░░░░░░░   75%
-Node.js         ██████████████████░░░░░░░   80%
-MongoDB         ████████████████████░░░░░   85%
-TypeScript      ████████████████░░░░░░░░░   65%
-PostgreSQL      ██████████████░░░░░░░░░░░   55%
-Express.js      ████████████████████░░░░░   85%
-Tailwind CSS    ████████████████████░░░░░   90%
-```
-
----
-
-## 🏆 Featured Projects
-
-<div align="center">
-
-### 🌾 AgroMart — *Team Leader*
-**Digital E-Commerce Platform for Agricultural Commerce**
-
-<a href="https://agro-mart-e2cb4.web.app">
-  <img src="https://img.shields.io/badge/🔗_Live_Demo-4CAF50?style=for-the-badge" alt="Live Demo" />
-</a>
-<a href="https://github.com/ashraful2871/Agro-Mart">
-  <img src="https://img.shields.io/badge/📂_GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" />
-</a>
-
-</div>
-
-> A comprehensive platform connecting farmers directly with consumers, featuring AI-powered crop disease detection and smart weather-based recommendations.
-
-**🔹 Key Features:**
-- 🌱 Farmer registration & product management with category filtering
-- 🛒 Full e-commerce functionality with Bkash, Nagad & card payments
-- 📊 Admin dashboard with analytics, charts & user management
-- 🤖 AI Crop-Doctor for disease detection
-- 🌤️ Weather-Wise farming recommendations
-
-**🔹 My Contributions as Team Leader:**
-- Led the development team and managed project workflow via Trello & GitHub
-- Designed landing pages and deployed the live site
-- Built responsive frontend with login system (3-attempt lockout)
-- Developed admin dashboard with protected routes and analytics charts
-- Implemented multi-language support and cart system
-
-**🛠️ Tech Stack:**
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<p align="center">
+  <sub>Also: Mongoose · Zod · JWT · Passport.js · RTK Query · TanStack Query · shadcn/ui · Cloudinary · Stripe · SSLCommerz · Gemini AI</sub>
 </p>
 
 ---
 
-<div align="center">
+## 🚀 Featured Projects
 
-### 📚 Collaborative Study Platform
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💇 Salon Management Platform</h3>
+      <sub><b>Full Stack · TypeScript · AI-powered</b></sub>
+      <p>A salon management system for clients and admins: authentication, role-based access, appointment scheduling, service management and dashboard analytics, with <b>Google Gemini AI</b> integration.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma" />
+        <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
+      </p>
+      <a href="https://salon.ashrafulash.com">🔗 Live</a> ·
+      <a href="https://github.com/ashraful2871/Salon-Management-Frontend">Frontend</a> ·
+      <a href="https://github.com/ashraful2871/Salon-Management-Server">Backend</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌾 AgroMart <sub>· Team Leader</sub></h3>
+      <sub><b>Full Stack · E-Commerce · MERN</b></sub>
+      <p>A marketplace connecting farmers directly with buyers. Includes Bkash/Nagad/card payments, an admin analytics dashboard, an AI crop-disease detector, weather-based farming tips and multi-language support.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
+        <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+      </p>
+      <a href="https://agro-mart-e2cb4.web.app">🔗 Live</a> ·
+      <a href="https://github.com/ashraful2871/Agro-Mart">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚖 Ride Booking System</h3>
+      <sub><b>Full Stack · TypeScript · Multi-role</b></sub>
+      <p>A ride-booking platform for riders, drivers and admins: registration, ride lifecycle and status tracking, driver earnings, and admin moderation with user blocking.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
+        <img src="https://img.shields.io/badge/RTK_Query-764ABC?style=flat-square&logo=redux&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Passport.js-34E27A?style=flat-square&logo=passport&logoColor=black" />
+      </p>
+      <a href="https://github.com/ashraful2871/ride-booking-system-frontend">Frontend</a> ·
+      <a href="https://github.com/ashraful2871/ride-booking-system-backend">Backend</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 Collaborative Study Platform</h3>
+      <sub><b>Full Stack · MERN · Role-based access</b></sub>
+      <p>Connects students, tutors and admins with study-session scheduling, study material management, JWT auth with Google/GitHub sign-in, and admin moderation tools.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" />
+        <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/JWT-000?style=flat-square&logo=jsonwebtokens" />
+      </p>
+      <a href="https://collaborative-study-platform.web.app">🔗 Live</a> ·
+      <a href="https://github.com/ashraful2871/Collaborative-Study-Client">Frontend</a> ·
+      <a href="https://github.com/ashraful2871/Collaborative-Study-server">Backend</a>
+    </td>
+  </tr>
+</table>
 
-<a href="#">
-  <img src="https://img.shields.io/badge/🔗_Live_Demo-2196F3?style=for-the-badge" alt="Live Demo" />
-</a>
-<a href="#">
-  <img src="https://img.shields.io/badge/📂_GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" />
-</a>
+<details>
+<summary><b>📂 More projects</b></summary>
+<br/>
 
-</div>
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **Mobile Financial Service** | bKash-style MFS with User, Agent and Admin roles: send money, cash-in, cash-out | React · Express · MongoDB · JWT | [Live](https://mobile-fs.web.app) · [Code](https://github.com/ashraful2871/Mobile-FS) |
+| **Car Rental Platform** | Post, search, sort and book cars with a personal booking dashboard | React · Express · MongoDB · JWT | [Live](https://car-rent-67bee.web.app) · [Client](https://github.com/ashraful2871/Car-rental-client) · [Server](https://github.com/ashraful2871/Car-Rental-Server) |
+| **Library Management API** | Book and borrow management with validation, filtering and aggregation | Express · TypeScript · Mongoose | [Live](https://assignment-3-inky-eight.vercel.app) · [Code](https://github.com/ashraful2871/Assignment-Library-Management-API) |
+| **Library Management UI** | Book CRUD, borrowing and summary views | React · RTK Query · TypeScript · shadcn/ui | [Code](https://github.com/ashraful2871/Library-Management-System-With-Redux) |
+| **Task Management** | Drag-and-drop Kanban board (To-Do / In Progress / Done) with live persistence | React · Express · MongoDB | [Code](https://github.com/ashraful2871/Task-Management) |
+| **Blog App (GraphQL)** | Blog backend built on a GraphQL API | TypeScript · GraphQL | [Code](https://github.com/ashraful2871/Blog-App-GraphQL) |
 
-> A platform connecting students, tutors, and admins for session scheduling and resource management with interactive learning tools.
-
-**🔹 Key Features:**
-- 🔐 JWT-based authentication with Google & GitHub login
-- 👥 Role-based access control (Student, Tutor, Admin)
-- 📅 Session scheduling & material management
-- 🛡️ Admin controls for user management & content moderation
-
-**🛠️ Tech Stack:**
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-</p>
+</details>
 
 ---
 
-<div align="center">
-
-### 🚗 Car Rent Platform
-
-<a href="#">
-  <img src="https://img.shields.io/badge/🔗_Live_Demo-FF5722?style=for-the-badge" alt="Live Demo" />
-</a>
-<a href="#">
-  <img src="https://img.shields.io/badge/📂_GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" />
-</a>
-
-</div>
-
-> User-friendly car rental platform for posting and booking vehicles with secure booking and real-time updates.
-
-**🔹 Key Features:**
-- 🚙 Add cars for rent with real-time UI updates
-- 📋 Personal dashboard for managing cars & bookings
-- ❌ Flexible booking cancellation system
-- 🔄 Real-time availability updates
-
-**🛠️ Tech Stack:**
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-</p>
-
----
-
-## 📈 GitHub Analytics
+## 📊 GitHub Stats
 
 <div align="center">
-  
-<p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashraful2871&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&text_color=FFFFFF" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ashraful2871&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1" alt="GitHub Streak" />
-</p>
 
-<p>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashraful2871&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&text_color=FFFFFF" alt="Top Languages" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ashraful2871&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A3E635&text_color=C9D1D9&rank_icon=github&cache_seconds=21600" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashraful2871&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&cache_seconds=21600" alt="Top languages" />
 
-<!-- GitHub Trophies -->
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=ashraful2871&theme=algolia&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
-</p>
+<img src="https://streak-stats.demolab.com?user=ashraful2871&hide_border=true&background=0D1117&ring=38BDF8&fire=A3E635&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashraful2871&custom_title=Ashraful's%20Contribution%20Graph&bg_color=0D1117&color=6366F1&line=6366F1&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ashraful2871&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=A3E635&area=true&area_color=38BDF8&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution graph" />
 
 </div>
 
@@ -262,59 +200,37 @@ Tailwind CSS    ████████████████████░�
 ## 🎓 Education
 
 <table>
-<tr>
-<td width="80" align="center">
-  <img src="https://img.icons8.com/color/96/000000/graduation-cap.png" width="50"/>
-</td>
-<td>
-  <h3>Bachelor of Arts in Sociology</h3>
-  <p><strong>Dhaka College</strong></p>
-  <p><em>Session: 2021-2022</em></p>
-</td>
-</tr>
+  <tr>
+    <td width="72" align="center" valign="top">
+      <img src="https://img.icons8.com/fluency/96/graduation-cap.png" width="44" alt="Education" />
+    </td>
+    <td>
+      <b>Bachelor of Arts in Sociology</b> · <b>Dhaka College</b><br/>
+      <sub>Session 2021–2022</sub><br/>
+      <sub>Software development skills built through self-study and 50+ hands-on projects.</sub>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 📫 Let's Connect!
-
 <div align="center">
 
-<p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision!</p>
+## 🤝 Let's Work Together
 
-<a href="mailto:ashrafulislam2758@gmail.com">
-  <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://www.linkedin.com/in/ashraful-islam-1ba47b318/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="tel:+8801759030544">
-  <img src="https://img.shields.io/badge/Call_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
-</a>
+**Hiring, or have a project in mind?** I'm open to full-time roles, freelance work and collaborations.
+
+<a href="mailto:ashrafulislam2758@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-38BDF8?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Hire me" /></a>
+<a href="https://www.linkedin.com/in/ashraful-islam-1ba47b318/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br/><br/>
 
-### 💡 *"Code is like humor. When you have to explain it, it's bad."* – Cory House
-
-<br/>
-
-<!-- Snake Animation -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashraful2871/ashraful2871/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ashraful2871/ashraful2871/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/ashraful2871/ashraful2871/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/ashraful2871/ashraful2871/output/github-snake.svg" />
 </picture>
 
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=100&section=footer" width="100%"/>
-
-<p>
-  <strong>⭐ From <a href="https://github.com/ashraful2871">ashraful2871</a></strong>
-</p>
-
-<p>
-  <em>Thanks for visiting my profile! Have a great day! 😊</em>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:A3E635&height=90&section=footer" width="100%" alt="" />
 
 </div>
